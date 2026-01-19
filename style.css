@@ -1,0 +1,236 @@
+/* ===== GLOBAL ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #dfe9ff, #b8c6ff, #dff6ff);
+    color: #1C1C1C;
+    animation: fadein 1s ease-in-out;
+}
+
+@keyframes fadein {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: linear-gradient(90deg, #4b63d1, #6a80ff, #3a4bb7);
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar a {
+    color: white;
+    margin: 18px;
+    font-size: 19px;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+/* Underline Animation */
+.navbar a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: #ffcf67;
+    transition: all 0.4s ease;
+    border-radius: 4px;
+}
+
+.navbar a:hover {
+    color: #ffcf67;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 82%;
+    background: white;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+    transition: 0.4s ease-in-out;
+}
+
+/* Glow hover */
+.container:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 15px 35px rgba(75, 99, 209, 0.35);
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+    color: #3a4bb7;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    color: #4257db;
+    background: linear-gradient(90deg, #4257db, #40e0d0);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+h3 {
+    text-align: center;
+    font-weight: 500;
+    opacity: 0.9;
+    margin-top: -10px;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+    font-size: 22px;
+    padding-left: 12px;
+    margin-top: 30px;
+    font-weight: bold;
+    color: #3048c5;
+    border-left: 6px solid #ffcf67;
+    background: #f9f4d9;
+    padding: 8px;
+    border-radius: 6px;
+    box-shadow: inset 0px 0px 8px rgba(0,0,0,0.08);
+}
+
+/* ===== PROFILE IMAGE ===== */
+.photo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.photo img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 5px solid #4b63d1;
+    transition: 0.4s ease;
+}
+
+.photo img:hover {
+    transform: scale(1.08) rotate(3deg);
+    border-color: #ffcf67;
+    box-shadow: 0px 10px 25px rgba(255,207,103,0.4);
+}
+
+/* ===== LIST STYLE ===== */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    background: #eef4ff;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+    border-left: 6px solid #7bb5ff;
+}
+
+ul li:hover {
+    background: #d6e9ff;
+    transform: translateX(8px);
+}
+
+/* ===== BUTTONS ===== */
+button, .btn {
+    background: linear-gradient(90deg, #4b63d1, #6a80ff, #50E3C2);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 20px;
+    width: 100%;
+    transition: 0.35s;
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-5px);
+    background: #ffcf67;
+    color: #1C1C1C;
+    box-shadow: 0px 10px 25px rgba(255,207,103,0.6);
+}
+
+/* ===== BOXES ===== */
+.box {
+    margin-bottom: 20px;
+    padding: 18px;
+    background: #eef8ff;
+    border-left: 6px solid #50E3C2;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.box:hover {
+    background: #dff6ff;
+    transform: translateX(10px);
+}
+
+/* ===== CONTACT FORM ===== */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 2px solid #d3d3ff;
+    border-radius: 10px;
+    transition: 0.25s;
+}
+
+input:focus, textarea:focus {
+    border-color: #4257db;
+    background: #eef4ff;
+    outline: none;
+}
+
+/* ===== SOCIAL BUTTONS ===== */
+.social a {
+    display: inline-block;
+    background: #4257db;
+    padding: 10px 16px;
+    color: white;
+    border-radius: 8px;
+    margin-right: 5px;
+    transition: 0.35s;
+}
+
+.social a:hover {
+    background: #ffcf67;
+    color: black;
+    transform: scale(1.1);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    color: #555;
+    font-size: 15px;
+}

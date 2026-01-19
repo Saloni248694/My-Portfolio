@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Friends</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Styling just for this table */
+.friend-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+}
+
+.friend-table th {
+    background: linear-gradient(90deg, #4b63d1, #6a80ff);
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.friend-table td {
+    padding: 15px;
+    border-bottom: 2px solid #e6e6ff;
+    transition: 0.3s;
+}
+
+/* Alternate row color */
+.friend-table tr:nth-child(even) {
+    background-color: #f4f7ff;
+}
+
+/* Hover effect */
+.friend-table tr:hover {
+    background: #dff6ff;
+    transform: scale(1.01);
+    cursor: pointer;
+}
+
+/* Message form styling */
+.message-box {
+    margin-top: 40px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.12);
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.message-box input, 
+.message-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.message-box input:focus,
+.message-box textarea:focus {
+    border-color: #6a80ff;
+    box-shadow: 0 0 10px rgba(106, 128, 255, 0.3);
+}
+
+.message-box button {
+    width: 100%;
+    padding: 14px;
+    background: #6a80ff;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.message-box button:hover {
+    background: #4b63d1;
+    transform: scale(1.03);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="friends.html">Friends</a>
+</div>
+
+
+
+    
+
+    
+
+    <!-- Message Form -->
+    <div class="message-box">
+        <h2 style="text-align:center;">Send a Message </h2>
+        
+        <input type="text" placeholder="Friend's Name">
+        <input type="email" placeholder="Friend's Email">
+        <textarea rows="5" placeholder="Write your message here..."></textarea>
+
+        <button>Send Message</button>
+    </div>
+
+</div>
+
+</body>
+</html>
